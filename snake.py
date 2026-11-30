@@ -1,9 +1,9 @@
 import random
 import tkinter as tk
 
-N = 21          # board size (cells)
-CELL = 22       # cell size (pixels)
-SPEED = 120     # milliseconds per move (lower = faster)
+N = 21          
+CELL = 22       
+SPEED = 120     
 
 DIRS = {"Up": (0, -1), "Down": (0, 1), "Left": (-1, 0), "Right": (1, 0),
         "w": (0, -1), "s": (0, 1), "a": (-1, 0), "d": (1, 0)}
